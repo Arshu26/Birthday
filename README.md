@@ -1,24 +1,69 @@
-# A Special Day for Arshiya 🎀
+# 🎂 Arshiya Ateeque – Birthday Website
 
-A responsive, interactive birthday surprise website built with HTML, CSS and vanilla JavaScript.
+A beautiful and interactive birthday surprise website created for **Arshiya Ateeque** using HTML, CSS, and JavaScript. 💗
 
-## Run it
-1. Extract the ZIP.
-2. Keep `index.html`, `style.css`, `script.js`, and the `assets` folder together.
-3. Open `index.html` in a modern browser.
+## ✨ Features
 
-## Personalize
-Open `script.js` and edit the `CONFIG` object:
-- `birthdayName`
-- `musicFile`
+- 🎀 Beautiful pastel pink birthday theme
+- 💖 Animated hearts and floating effects
+- 🎂 Interactive birthday cake with candle interaction
+- 🎁 Gift-opening surprise
+- 💌 Special birthday letter
+- 💝 Interactive flip birthday wish cards
+- 🎉 Confetti animations
+- 📱 Responsive design for mobile and desktop
+- 🎵 Optional background music support
 
-The letter text is in `index.html` inside `<article class="letter">`.
+## 🛠️ Technologies Used
 
-## Optional music
-Add a royalty-free MP3 named `birthday-music.mp3` inside `assets/`. The sound button starts playback only after the visitor clicks it. No music file is included.
+- HTML5
+- CSS3
+- JavaScript
 
-## Files
-- `index.html` — page structure and birthday content
-- `style.css` — styling, responsive layout and animations
-- `script.js` — navigation, cake/gift interactions, cards, confetti and optional music
-- `assets/` — optional local media assets
+## 📂 Project Structure
+
+```text
+Arshiya-Birthday-Website/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── assets/
+    └── README.txt
+```
+
+## 🚀 How to Run
+
+1. Download or clone this repository.
+2. Extract the project folder.
+3. Open `index.html` in your browser.
+4. Enjoy the birthday surprise! 🎉
+
+## 💻 Run Locally
+
+```bash
+git clone YOUR_REPOSITORY_LINK
+```
+
+Open the project folder and run `index.html` in your browser.
+
+## 🎨 Customization
+
+You can customize:
+- Birthday person's name
+- Birthday messages
+- Birthday letter
+- Wish cards
+- Background music
+
+## ❤️ Made With Love
+
+A little digital surprise made with love, creativity, and lots of birthday wishes.
+
+**Happy Birthday, Arshiya Ateeque!** 🎂💗
+
+---
+
+⭐ If you like this project, don't forget to star the repository!
