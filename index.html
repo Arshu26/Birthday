@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f6" />
+  <title>A Special Day for Arshiya 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true" id="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Birthday home"><span class="brand-heart">♡</span> a little surprise</a>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" title="Toggle music">♫ <span>Sound off</span></button>
+  </header>
+
+  <main class="experience" id="experience">
+    <div class="progress" aria-label="Celebration progress"><span id="progressFill"></span></div>
+
+    <section class="screen active" id="welcome" data-step="0">
+      <div class="emoji-pair">🥹💕</div>
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h1 class="welcome-title">Hey, <span>Arshiya</span>!</h1>
+      <p class="lead">Someone deserves to feel extra special today.</p>
+      <div class="welcome-art" aria-hidden="true">
+        <span class="art-heart h1">♥</span><span class="art-heart h2">♡</span>
+        <div class="gift-mini"><i></i><b></b><em></em></div>
+        <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span>
+      </div>
+      <button class="primary-btn" data-next="birthday">Open your surprise <span>→</span></button>
+      <p class="tiny-note">made with a little extra love</p>
+    </section>
+
+    <section class="screen" id="birthday" data-step="1">
+      <div class="fairy-lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <div class="birthday-illustration" aria-hidden="true">
+        <span class="balloon balloon-one"></span><span class="balloon balloon-two"></span>
+        <span class="balloon balloon-three"></span>
+        <div class="cake-small"><div class="candle-small"></div><div class="cake-top"></div><div class="cake-body"></div><div class="cake-plate"></div></div>
+      </div>
+      <h2 class="script-heading">Happy Birthday</h2>
+      <h1 class="name-heading">Arshiya Ateeque <span>♡</span></h1>
+      <p class="lead">Wishing you a day filled with soft smiles,<br>sweet surprises and beautiful memories.</p>
+      <button class="primary-btn" data-next="wish">Let's celebrate <span>→</span></button>
+      <div class="flower-row" aria-hidden="true">✿　❀　✿　❀　✿</div>
+    </section>
+
+    <section class="screen" id="wish" data-step="2">
+      <p class="eyebrow">MAKE A LITTLE WISH</p>
+      <h2 class="section-title">A moment just for you</h2>
+      <p class="lead">Take a breath, close your eyes, and wish for something wonderful.</p>
+      <div class="wish-card">
+        <div class="wish-moon">☾</div>
+        <div class="wish-stars">✦　·　✧　·　✦</div>
+        <p>May this new chapter bring you<br><strong>everything your heart hopes for.</strong></p>
+      </div>
+      <button class="primary-btn" data-next="cake">I made a wish <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="cake" data-step="3">
+      <p class="eyebrow">IT'S CAKE TIME</p>
+      <h2 class="section-title">Make a wish, Arshiya 🎂</h2>
+      <p class="lead">Your birthday cake is waiting. Blow out the candle!</p>
+      <div class="cake-scene" id="cakeScene">
+        <div class="flame" id="flame"></div>
+        <div class="candle"><span></span></div>
+        <div class="icing"><i></i><i></i><i></i><i></i></div>
+        <div class="cake-layer"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+        <span class="cake-cherry">●</span>
+      </div>
+      <p class="interaction-hint" id="cakeHint">Tap the button to blow out your candle</p>
+      <button class="primary-btn" id="blowButton" type="button">Blow the candle <span>✧</span></button>
+      <button class="text-btn hidden" id="cakeContinue" data-next="gift" type="button">Continue to your gift →</button>
+    </section>
+
+    <section class="screen" id="gift" data-step="4">
+      <p class="eyebrow">ONE MORE LITTLE SURPRISE</p>
+      <h2 class="section-title">A gift for you</h2>
+      <p class="lead">Because birthdays should come with surprises.</p>
+      <button class="gift-button" id="giftButton" type="button" aria-label="Open the birthday gift">
+        <span class="gift-sparkle">✦</span><span class="gift-bow"></span><span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon"></span>
+      </button>
+      <p class="interaction-hint" id="giftHint">Tap your present to open it</p>
+      <button class="primary-btn hidden" id="letterContinue" data-next="letter" type="button">Read your letter <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="letter" data-step="5">
+      <p class="eyebrow">WORDS FROM THE HEART</p>
+      <h2 class="section-title">A little letter for you</h2>
+      <article class="letter">
+        <div class="letter-top">with love, just for you <span>♡</span></div>
+        <h3>Dear Arshiya,</h3>
+        <p>On your special day, I hope you remember how wonderful and deserving of happiness you are. May your days be filled with laughter, your heart with peace, and your path with beautiful opportunities.</p>
+        <p>Keep being your lovely self. May this year bring you countless reasons to smile, little moments that become big memories, and dreams that find their way to you.</p>
+        <p class="letter-signoff">Have the most beautiful birthday!</p>
+        <div class="signature">With love ♡</div>
+      </article>
+      <button class="primary-btn" data-next="wishes">A few more wishes <span>→</span></button>
+    </section>
+
+    <section class="screen" id="wishes" data-step="6">
+      <p class="eyebrow">LITTLE WISHES, BIG LOVE</p>
+      <h2 class="section-title">Flip these birthday wishes</h2>
+      <p class="lead">Tap each card to reveal a little wish for your year ahead.</p>
+      <div class="wish-grid">
+        <button class="flip-card" type="button"><span class="flip-inner"><span class="flip-front"><b>01</b><span>🌷</span><strong>A year of growth</strong><small>tap to flip</small></span><span class="flip-back">May you bloom in every place life plants you. 🌸</span></span></button>
+        <button class="flip-card" type="button"><span class="flip-inner"><span class="flip-front"><b>02</b><span>✨</span><strong>A year of magic</strong><small>tap to flip</small></span><span class="flip-back">May beautiful surprises find you when you least expect them.</span></span></button>
+        <button class="flip-card" type="button"><span class="flip-inner"><span class="flip-front"><b>03</b><span>🦋</span><strong>A year of courage</strong><small>tap to flip</small></span><span class="flip-back">May you always be brave enough to chase what makes you happy.</span></span></button>
+        <button class="flip-card" type="button"><span class="flip-inner"><span class="flip-front"><b>04</b><span>💗</span><strong>A year of love</strong><small>tap to flip</small></span><span class="flip-back">May you feel loved, appreciated and cherished every day.</span></span></button>
+      </div>
+      <div class="final-note"><span>🎀</span><h3>Stay happy, Arshiya!</h3><p>Keep smiling and never stop shining. The world is lovelier with you in it.</p></div>
+      <button class="primary-btn" id="restartButton" type="button">Replay the surprise <span>↻</span></button>
+    </section>
+  </main>
+
+  <footer>crafted for Arshiya Ateeque <span>♡</span></footer>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
